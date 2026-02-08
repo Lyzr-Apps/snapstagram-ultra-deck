@@ -1,0 +1,51 @@
+{
+  "agent_name": "Content Creation Assistant",
+  "agent_id": "69882f1fb662c978044a154a",
+  "test_message": "Just captured a beautiful sunset at the beach with my friends. We're all smiling and the sky has amazing orange and pink colors. Help me create an engaging post for this moment!",
+  "expected_purpose": "Analyzes user's photo/video context to suggest engaging captions, relevant hashtags, and filter recommendations for social media posts",
+  "timestamp": "2026-02-08T06:38:17.495157",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "captions": [
+        "Chasing the sun with my favorite people \ud83c\udf05",
+        "Moments like these are what memories are made of \ud83d\udc96",
+        "Sunsets and smiles\u2014we had both in abundance! \ud83d\ude0a",
+        "Caught between the sunset and my squad \ud83c\udf04\u2728",
+        "Bringing home a piece of the sun tonight! \ud83c\udfd6\ufe0f"
+      ],
+      "hashtags": [
+        "#BeachSunset",
+        "#GoldenHour",
+        "#SunsetLovers",
+        "#SquadGoals",
+        "#OceanVibes",
+        "#ChasingSunsets",
+        "#FriendsForever",
+        "#NatureLovers",
+        "#SunsetMagic",
+        "#GoodVibesOnly",
+        "#BeachLife",
+        "#SmilesAndSunsets",
+        "#OrangeSky",
+        "#PinkMoments",
+        "#InstaGood"
+      ],
+      "filters": [
+        "Clarendon",
+        "Ludwig",
+        "Valencia",
+        "Brighten with slight contrast",
+        "Enhance saturation to highlight colors"
+      ],
+      "additional_tips": "Try capturing an Instagram story with a boomerang of you and your friends jumping with the sunset in the background for some dynamic content!"
+    },
+    "metadata": {
+      "agent_name": "Content Creation Assistant",
+      "timestamp": "2023-11-01T18:30:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"captions\": [\n      \"Chasing the sun with my favorite people \ud83c\udf05\",\n      \"Moments like these are what memories are made of \ud83d\udc96\",\n      \"Sunsets and smiles\u2014we had both in abundance! \ud83d\ude0a\",\n      \"Caught between the sunset and my squad \ud83c\udf04\u2728\",\n      \"Bringing home a piece of the sun tonight! \ud83c\udfd6\ufe0f\"\n    ],\n    \"hashtags\": [\n      \"#BeachSunset\",\n      \"#GoldenHour\",\n      \"#SunsetLovers\",\n      \"#SquadGoals\",\n      \"#OceanVibes\",\n      \"#ChasingSunsets\",\n      \"#FriendsForever\",\n      \"#NatureLovers\",\n      \"#SunsetMagic\",\n      \"#GoodVibesOnly\",\n      \"#BeachLife\",\n      \"#SmilesAndSunsets\",\n      \"#OrangeSky\",\n      \"#PinkMoments\",\n      \"#InstaGood\"\n    ],\n    \"filters\": [\n      \"Clarendon\",\n      \"Ludwig\",\n      \"Valencia\",\n      \"Brighten with slight contrast\",\n      \"Enhance saturation to highlight colors\"\n    ],\n    \"additional_tips\": \"Try capturing an Instagram story with a boomerang of you and your friends jumping with the sunset in the background for some dynamic content!\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Content Creation Assistant\",\n    \"timestamp\": \"2023-11-01T18:30:00Z\"\n  }\n}"
+}

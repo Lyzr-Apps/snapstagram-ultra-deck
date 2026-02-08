@@ -1,0 +1,14 @@
+{
+  "workflow_name": "SocialFusion Content Creation",
+  "created_at": "2026-02-08",
+  "agents": [
+    {
+      "node_id": "content_creation_assistant",
+      "agent_id": "69882f1fb662c978044a154a",
+      "agent_name": "Content Creation Assistant",
+      "agent_type": "single",
+      "status": "active"
+    }
+  ],
+  "total_agents": 1
+}

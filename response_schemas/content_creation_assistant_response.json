@@ -1,0 +1,111 @@
+{
+  "agent_name": "Content Creation Assistant",
+  "agent_id": "69882f1fb662c978044a154a",
+  "agent_purpose": "content_suggestions",
+  "description": "Schema for social media content suggestions including captions, hashtags, and filter recommendations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "captions": [
+        "string"
+      ],
+      "hashtags": [
+        "string"
+      ],
+      "filters": [
+        "string"
+      ],
+      "additional_tips": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "captions": [
+        "Chasing the sun with my favorite people \ud83c\udf05",
+        "Moments like these are what memories are made of \ud83d\udc96",
+        "Sunsets and smiles\u2014we had both in abundance! \ud83d\ude0a",
+        "Caught between the sunset and my squad \ud83c\udf04\u2728",
+        "Bringing home a piece of the sun tonight! \ud83c\udfd6\ufe0f"
+      ],
+      "hashtags": [
+        "#BeachSunset",
+        "#GoldenHour",
+        "#SunsetLovers",
+        "#SquadGoals",
+        "#OceanVibes",
+        "#ChasingSunsets",
+        "#FriendsForever",
+        "#NatureLovers",
+        "#SunsetMagic",
+        "#GoodVibesOnly",
+        "#BeachLife",
+        "#SmilesAndSunsets",
+        "#OrangeSky",
+        "#PinkMoments",
+        "#InstaGood"
+      ],
+      "filters": [
+        "Clarendon",
+        "Ludwig",
+        "Valencia",
+        "Brighten with slight contrast",
+        "Enhance saturation to highlight colors"
+      ],
+      "additional_tips": "Try capturing an Instagram story with a boomerang of you and your friends jumping with the sunset in the background for some dynamic content!"
+    },
+    "metadata": {
+      "agent_name": "Content Creation Assistant",
+      "timestamp": "2023-11-01T18:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T06:38:17.495641",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "captions": [
+        "Chasing the sun with my favorite people \ud83c\udf05",
+        "Moments like these are what memories are made of \ud83d\udc96",
+        "Sunsets and smiles\u2014we had both in abundance! \ud83d\ude0a",
+        "Caught between the sunset and my squad \ud83c\udf04\u2728",
+        "Bringing home a piece of the sun tonight! \ud83c\udfd6\ufe0f"
+      ],
+      "hashtags": [
+        "#BeachSunset",
+        "#GoldenHour",
+        "#SunsetLovers",
+        "#SquadGoals",
+        "#OceanVibes",
+        "#ChasingSunsets",
+        "#FriendsForever",
+        "#NatureLovers",
+        "#SunsetMagic",
+        "#GoodVibesOnly",
+        "#BeachLife",
+        "#SmilesAndSunsets",
+        "#OrangeSky",
+        "#PinkMoments",
+        "#InstaGood"
+      ],
+      "filters": [
+        "Clarendon",
+        "Ludwig",
+        "Valencia",
+        "Brighten with slight contrast",
+        "Enhance saturation to highlight colors"
+      ],
+      "additional_tips": "Try capturing an Instagram story with a boomerang of you and your friends jumping with the sunset in the background for some dynamic content!"
+    },
+    "metadata": {
+      "agent_name": "Content Creation Assistant",
+      "timestamp": "2023-11-01T18:30:00Z"
+    }
+  },
+  "test_passed": true
+}
